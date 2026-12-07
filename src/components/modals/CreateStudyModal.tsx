@@ -273,3 +273,4 @@ export const CreateStudyModal: React.FC<CreateStudyModalProps> = ({ onClose }) =
     </div>
   );
 };
+
